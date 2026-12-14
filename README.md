@@ -6,12 +6,9 @@
 
 ## 预览
 
-> 图片待上传，把路径换成你自己仓库里的图片即可。
-
 ![主界面](docs/images/main.jpg)
 ![开机欢迎页](docs/images/welcome.jpg)
 ![WiFi 连接页](docs/images/wifi.jpg)
-![硬件实物](docs/images/board.jpg)
 
 ## 功能特性
 
