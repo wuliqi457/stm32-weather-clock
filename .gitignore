@@ -1,0 +1,23 @@
+# Keil MDK 编译产物
+mdk/Objects/
+mdk/Listings/
+mdk/DebugConfig/
+*.o
+*.d
+*.axf
+*.hex
+*.htm
+*.map
+*.crf
+*.dep
+*.lst
+*.build_log.htm
+
+# 编辑器/系统临时文件
+.vscode/
+*.uvguix.*
+
+# 备份文件
+*.bak
+*.bak_*
+_backup_*/
